@@ -9,8 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        navy:       '#1B3A6B',
+        blue:       '#2E86AB',
+        teal:       '#00838F',
+        gold:       '#E07B39',
+        'nl-green': '#2E7D32',
+        'nl-red':   '#C62828',
+        purple:     '#6D28D9',
+      },
+      fontFamily: {
+        sans: ['Sora', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
       },
     },
   },
